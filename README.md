@@ -1,6 +1,8 @@
 # VS Code 动态背景
 
-这里收录了 35 组动态背景，每组提供 GIF 和 WebP 两种格式。点击静态预览图可查看 WebP 动画，也可通过图下的链接打开 GIF。
+这里收录了 35 组动态背景，每组提供 GIF 和 WebP 两种格式。点击静态预览图可打开该主题的推荐格式。图下保留两种格式的链接，方便对照。
+
+在 VS Code 的 Agents 窗口中，运行 `Chat: Set Background...`，选择 `Image...`，再选择已下载的文件。用 `Chat: Change Background Layout...` 调整布局。[官方使用说明](https://code.visualstudio.com/docs/chat/chat-overview#_customize-the-agents-window-chat-background)
 
 [第一辑 · 01–16](#第一辑)　/　[第二辑 · 17–35](#第二辑)
 
@@ -10,13 +12,13 @@
 <tr>
 <td width="50%" valign="top">
 <h3>01 · 晨昏线</h3>
-<a href="images/01_terminator/04_terminator.webp"><img src="previews/01_terminator.webp" alt="晨昏线的动画截图" width="560"></a>
+<a href="images/01_terminator/04_terminator.gif"><img src="previews/01_terminator.webp" alt="晨昏线的动画截图" width="560"></a>
 <p>从地球夜侧望向日出，绿色气辉沿地平线展开，极光和云间闪电在远处亮起。</p>
 <a href="images/01_terminator/04_terminator.gif">GIF</a> · <a href="images/01_terminator/04_terminator.webp">WebP</a>
 </td>
 <td width="50%" valign="top">
 <h3>02 · 点阵</h3>
-<a href="images/02_lattice/05_lattice.webp"><img src="previews/02_lattice.webp" alt="点阵的动画截图" width="560"></a>
+<a href="images/02_lattice/05_lattice.gif"><img src="previews/02_lattice.webp" alt="点阵的动画截图" width="560"></a>
 <p>三组圆波在点阵屏上交叠，扫描线扫过屏面，琥珀色光点沿行移动。</p>
 <a href="images/02_lattice/05_lattice.gif">GIF</a> · <a href="images/02_lattice/05_lattice.webp">WebP</a>
 </td>
@@ -94,7 +96,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>13 · 字符放映厅</h3>
-<a href="images/13_donut/36_donut.webp"><img src="previews/13_donut.webp" alt="字符放映厅的动画截图" width="560"></a>
+<a href="images/13_donut/36_donut.gif"><img src="previews/13_donut.webp" alt="字符放映厅的动画截图" width="560"></a>
 <p>字符甜甜圈和带环行星在琥珀色终端里旋转，一颗彗星划过星空。</p>
 <a href="images/13_donut/36_donut.gif">GIF</a> · <a href="images/13_donut/36_donut.webp">WebP</a>
 </td>
@@ -108,7 +110,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>15 · Git 地铁图</h3>
-<a href="images/15_gitmetro/40_gitmetro.webp"><img src="previews/15_gitmetro.webp" alt="Git 地铁图的动画截图" width="560"></a>
+<a href="images/15_gitmetro/40_gitmetro.gif"><img src="previews/15_gitmetro.webp" alt="Git 地铁图的动画截图" width="560"></a>
 <p>列车沿主线和分支行驶，在合并处交汇，HEAD 站持续闪烁。</p>
 <a href="images/15_gitmetro/40_gitmetro.gif">GIF</a> · <a href="images/15_gitmetro/40_gitmetro.webp">WebP</a>
 </td>
@@ -211,7 +213,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>29 · 夜行列车</h3>
-<a href="images/29_night_train/30_night_train.webp"><img src="previews/29_night_train.webp" alt="夜行列车的动画截图" width="560"></a>
+<a href="images/29_night_train/30_night_train.gif"><img src="previews/29_night_train.webp" alt="夜行列车的动画截图" width="560"></a>
 <p>像素月夜里，一列亮着窗灯的火车驶过湖上高架桥。</p>
 <a href="images/29_night_train/30_night_train.gif">GIF</a> · <a href="images/29_night_train/30_night_train.webp">WebP</a>
 </td>
